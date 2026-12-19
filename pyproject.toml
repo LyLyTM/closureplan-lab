@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "closureplan-lab"
+version = "0.1.0"
+description = "Mo phong ClosurePlan: dong kin tien dieu kien AND-OR co xet rui ro cho lap ke hoach cong cu"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["closureplan_lab"]
